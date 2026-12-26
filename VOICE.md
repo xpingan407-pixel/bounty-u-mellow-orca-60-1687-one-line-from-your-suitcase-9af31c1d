@@ -1,0 +1,1 @@
+The tone of this suitcase line is resigned yet adventurous, capturing the bittersweet feeling of packing up and moving forward.

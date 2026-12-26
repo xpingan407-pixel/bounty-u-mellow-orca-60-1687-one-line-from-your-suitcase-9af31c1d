@@ -1,0 +1,1 @@
+One sentence, a line from a suitcase before the trip, describing anticipation: "Packed with coffee-stained maps and a half-read novel, my suitcase stands ready at the door, humming with the quiet excitement of destinations yet unnamed."

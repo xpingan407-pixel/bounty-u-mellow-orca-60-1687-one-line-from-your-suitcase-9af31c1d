@@ -1,0 +1,3 @@
+# One-Sentence Explanation
+
+The unopened-for-a-week detail is the best line because it transforms a mundane, everyday object—like a suitcase that has been sitting untouched for seven days—into a subtle yet powerful clue. It immediately raises questions about what was inside, why it was left alone, and what secrets the suitcase might hold, turning a simple piece of information into a hook that invites curiosity and storytelling.

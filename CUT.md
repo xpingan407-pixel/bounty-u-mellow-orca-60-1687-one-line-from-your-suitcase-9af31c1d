@@ -1,0 +1,1 @@
+Cut the verbose caption to fit the 120-character limit.
